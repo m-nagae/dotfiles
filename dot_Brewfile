@@ -10,12 +10,16 @@ brew "gettext"
 brew "chezmoi"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# Library for command-line editing
+brew "readline"
 # Modern, maintained replacement for ls
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
 # Command-line fuzzy finder written in Go
@@ -30,12 +34,8 @@ brew "git"
 brew "git-delta"
 # Open-source build automation tool based on the Groovy and Kotlin DSL
 brew "gradle"
-# Agent multiplexer that lives in your terminal
-brew "herdr"
 # Curl statistics made simple
 brew "httpstat"
-# Git-compatible distributed version control system
-brew "jj"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Lazier way to manage everything docker
@@ -58,18 +58,14 @@ brew "unibilium"
 brew "neovim"
 # Password generator
 brew "pwgen"
-# Library for command-line editing
-brew "readline"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Send macOS User Notifications from the command-line
 brew "terminal-notifier"
 # Text interface for Git repositories
 brew "tig"
-# Terminal multiplexer
-brew "tmux"
-# CLI tool that moves files or folder to the trash
-brew "trash"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
 # Pluggable terminal workspace, with terminal multiplexer as the base feature
 brew "zellij"
 # Shell extension to navigate your filesystem faster
@@ -161,8 +157,6 @@ cask "visual-studio-code"
 cask "waves-central"
 # Video communication and virtual meeting platform
 cask "zoom"
-mas "AmorphousDiskMark", id: 1168254295
-mas "AmorphousMemoryMark", id: 1495719766
 mas "Compressor", id: 6746516157
 mas "Final Cut Pro", id: 1631624924
 mas "Keynote", id: 361285480
