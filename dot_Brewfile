@@ -66,8 +66,6 @@ brew "terminal-notifier"
 brew "tig"
 # Feature-rich command-line audio/video downloader
 brew "yt-dlp"
-# Pluggable terminal workspace, with terminal multiplexer as the base feature
-brew "zellij"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
 # Stand alone ad blocker
@@ -76,7 +74,7 @@ cask "adguard"
 cask "adguard-vpn"
 # Tools for building Android applications
 cask "android-studio"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Menu bar calendar
 cask "calendr"
@@ -92,6 +90,7 @@ cask "disk-drill"
 cask "dockdoor"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Japanese JetBrains Mono variant with Nerd Fonts icons
 cask "font-udev-gothic-nf"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -133,8 +132,6 @@ cask "obsidian"
 cask "onyx"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
-# Collaboration platform for API development
-cask "postman"
 # Control your tools with a few keystrokes
 cask "raycast"
 # Tool to reverse the direction of scrolling
