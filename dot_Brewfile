@@ -100,8 +100,6 @@ cask "github"
 cask "google-chrome"
 # Client for the Google Drive storage service
 cask "google-drive"
-# Japanese input software
-cask "google-japanese-ime"
 # Homebrew's official GUI
 cask "homebrew-app"
 # Free and open-source media player
@@ -134,8 +132,6 @@ cask "onyx"
 cask "pearcleaner"
 # Control your tools with a few keystrokes
 cask "raycast"
-# Tool to reverse the direction of scrolling
-cask "scroll-reverser"
 # Download manager for Spitfire audio libraries
 cask "spitfire-audio"
 # Browse and preview sounds from Splice’s entire catalog
